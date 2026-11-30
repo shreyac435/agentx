@@ -1,0 +1,23 @@
+fold 0: threshold 0.97  held-out score  46.0  wrong 1
+fold 1: threshold 0.97  held-out score  45.6  wrong 0
+fold 2: threshold 0.97  held-out score  45.0  wrong 0
+fold 3: threshold 0.98  held-out score  44.7  wrong 1
+fold 4: threshold 0.97  held-out score  45.3  wrong 0
+cross-validated: score 45.3, wrong commits 2, earliness 10.0%
+full dev fit: threshold 0.97, score 45.3, wrong 2, earliness 10.0%
+hazard table:
+  comma/0    seen   30  corrected later   9  hazard 0.250
+  comma/1    seen    2  corrected later   2  hazard 0.250
+  comma/2    seen    3  corrected later   0  hazard 0.077
+  comma/3    seen   12  corrected later   0  hazard 0.045
+  comma/cue  seen   44  corrected later   4  hazard 0.093
+  end        seen  148  corrected later   0  hazard 0.006
+  fixed      seen  153  corrected later   0  hazard 0.006
+  none/0     seen  227  corrected later   8  hazard 0.038
+  none/1     seen   55  corrected later   0  hazard 0.015
+  none/2     seen   45  corrected later   0  hazard 0.018
+  none/3     seen   42  corrected later   0  hazard 0.019
+  none/cue   seen  135  corrected later   2  hazard 0.021
+  stop/0     seen    7  corrected later   7  hazard 0.471
+  stop/1     seen    3  corrected later   3  hazard 0.308
+  stop/cue   seen    4  corrected later   2  hazard 0.214
